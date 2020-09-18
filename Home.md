@@ -1,1 +1,1 @@
-Welcome to the caprover-vps wiki!
+Setup your own PaaS with [CapRover](https://caprover.com).
